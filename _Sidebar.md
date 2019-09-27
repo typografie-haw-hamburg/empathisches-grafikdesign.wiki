@@ -1,13 +1,13 @@
 **[[Home]]**
 
-**basil.js**
+**p5.js**
 * [[basil.js Funktionen]]
-* [[basil.js Wishlist]]
 
 **JavaScript**
 * [[Variablen]]
 * [[Loops]]
 * [[if else]]
+* ...
 
 **Tools**
 * [[Sublime]]

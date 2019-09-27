@@ -1,9 +1,9 @@
 # if / else
-Die if-Anweisung ist eine sogenannte *konditionale Anweisung* (engl. conditional statement), das heißt, der in ihr enthaltene Programmcode wird nur ausgeführt, wenn eine bestimmte Voraussetzung erfüllt ist. Das if-Statement lässt sich somit dazu nutzen den eigentlichen Programmablauf zu ändern und somit «Abzweigungen» in das Programm einzubauen.
+Die if-Anweisung ist eine sogenannte *konditionale Anweisung* (engl. conditional statement), das heißt, der in ihr enthaltene Programmcode wird nur ausgeführt, wenn eine bestimmte Voraussetzung erfüllt ist. Das if-Statement lässt sich somit dazu nutzen, den eigentlichen Programmablauf zu ändern und somit "Abzweigungen" in das Programm einzubauen.
 
 Grundstruktur des if-Statements:
 ```js
-if( x == 4 ) {
+if( x === 4 ) {
   // do something
 }
 ```
@@ -13,7 +13,7 @@ In den Klammern wird die Voraussetzung überprüft. Im obigen Beispiel wird übe
 Zusätzlich kann das if-Statement zusammen mit einem else-Statement benutzt werden. Die Struktur dieser Statements sieht dann wie folgt aus:
 
 ```js
-if( x == 4 ) {
+if( x === 4 ) {
   // do something
 } else {
   // do something else
