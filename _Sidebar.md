@@ -1,7 +1,7 @@
 **[[Home]]**
 
 **p5.js**
-* [[basil.js Funktionen]]
+* [[p5.js Funktionen]]
 
 **JavaScript**
 * [[Variablen]]
