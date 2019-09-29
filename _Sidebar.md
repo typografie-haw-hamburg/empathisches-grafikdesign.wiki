@@ -12,7 +12,7 @@
 
 **Resources**
 * [[Infografik]]
-* [[Datenbank]]
+* [[Datenquellen]]
 
 **Hilfe**
 * [[Debugging]]
