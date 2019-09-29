@@ -1,8 +1,5 @@
 **[[Home]]**
 
-**p5.js**
-* [[p5.js Funktionen]]
-
 **JavaScript**
 * [[Variablen]]
 * [[Loops]]
@@ -10,10 +7,12 @@
 * ...
 
 **Tools**
+* [[Apps]]
 * [[Sublime]]
 
 **Resources**
-* [[Links]]
+* [[Infografik]]
+* [[Datenbank]]
 
 **Hilfe**
 * [[Debugging]]
