@@ -7,6 +7,10 @@ Eine Liste mit Apps zum Aufzeichnen und Tracken von Daten
 
 - Activity Tracker – Kostenpflichtig (5€), Schritte etc. aufzeichnen
 
+- Lifesum - Ernährungstracker
+
+- Komoot - Aktivitäts-/Strecken Tracker
+
 - [Loop Habit Tracker](https://play.google.com/store/apps/details?id=org.isoron.uhabits&hl=de) – Android, selbst eingegebene Habits etc können getrackt werden, CSV Export möglich
 
 ---
