@@ -5,6 +5,10 @@ Eine Liste mit Apps zum Aufzeichnen und Tracken von Daten
 
 - Apple Health – Vorinstallierte iPhone-App
 
+- Activity Tracker – Kostenpflichtig (5€), Schritte etc. aufzeichnen
+
+---
+
 - [little snitch](https://www.obdev.at/products/littlesnitch/index-de.html) – macht Internetverbindungen von Programmen sichtbar
 
 ... Liste bitte erweitern!
