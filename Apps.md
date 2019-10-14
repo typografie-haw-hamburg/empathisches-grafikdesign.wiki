@@ -9,7 +9,7 @@ Eine Liste mit Apps zum Aufzeichnen und Tracken von Daten
 
 - [Lifesum](https://lifesum.com/de/) - Ernährungstracker
 
-- [Komoot](https://www.komoot.de/)- Aktivitäts-/Strecken Tracker
+- [Komoot](https://www.komoot.de/) - Aktivitäts-/Strecken Tracker
 
 - [Loop Habit Tracker](https://play.google.com/store/apps/details?id=org.isoron.uhabits&hl=de) – Android, selbst eingegebene Habits etc können getrackt werden, CSV Export möglich
 
