@@ -17,10 +17,14 @@ Eine Liste mit Apps zum Aufzeichnen und Tracken von Daten
 
 ---
 
-- [little snitch](https://www.obdev.at/products/littlesnitch/index-de.html) – macht Internetverbindungen von Programmen sichtbar
+#### Apps, die nebenbei auch Daten generieren
+
+- [Little Snitch](https://www.obdev.at/products/littlesnitch/index-de.html) – macht Internetverbindungen von Programmen sichtbar
+
+- [NetLimiter](https://www.netlimiter.com/products/nl4) - wie Little Snitch aber für Windows, Test- & Kaufversion, bereitet Datenverbindungen auf in Gruppen (Social, Video, ...)
 
 - [uBlock](https://ublock.org/) – Adblocker
 
-- [NetLimiter](https://www.netlimiter.com/products/nl4) - wie Little Snitch aber für Windows, Test- & Kaufversion, bereitet Datenverbindungen auf in Gruppen (Social, Video, ...)
+---
 
 ... Liste bitte erweitern!
