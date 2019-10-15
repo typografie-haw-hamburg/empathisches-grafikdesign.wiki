@@ -3,9 +3,9 @@ Eine Liste mit Apps zum Aufzeichnen und Tracken von Daten
 - [Reporter App](https://apps.apple.com/us/app/reporter-app/id779697486) – App zum Aufzeichnen von Alltagsaktivitäten
 - [Nomie](https://nomie.app/) – Flexibler web-basierter Tracker
 
-- Apple Health – Vorinstallierte iPhone-App
+- [Apple Health](https://www.apple.com/de/ios/health/) – iPhone-App zum Tracken von gesundheitsrelevanten Daten (Schritte, Herzfrequenz etc.)
 
-- Activity Tracker – Kostenpflichtig (5€), Schritte etc. aufzeichnen
+- [Activity Tracker](https://apps.apple.com/de/app/activity-tracker-schrittz%C3%A4hler/id993667592) – Kostenpflichtig (5€), Schritte aufzeichnen
 
 - [Lifesum](https://lifesum.com/de/) – Ernährungstracker
 
