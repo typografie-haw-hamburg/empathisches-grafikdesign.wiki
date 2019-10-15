@@ -1,23 +1,41 @@
 Eine Liste mit Apps zum Aufzeichnen und Tracken von Daten
 
+### Alltag / Habits
+
+- [Nomie](https://nomie.app/) – Flexibler web-basierter Tracker, der alles Mögliche aufzeichnen kann
 - [Reporter App](https://apps.apple.com/us/app/reporter-app/id779697486) – App zum Aufzeichnen von Alltagsaktivitäten
-- [Nomie](https://nomie.app/) – Flexibler web-basierter Tracker
-
-- [Apple Health](https://www.apple.com/de/ios/health/) – iPhone-App zum Tracken von gesundheitsrelevanten Daten (Schritte, Herzfrequenz etc.)
-
-- [Activity Tracker](https://apps.apple.com/de/app/activity-tracker-schrittz%C3%A4hler/id993667592) – Kostenpflichtig (5€), Schritte aufzeichnen
-
-- [Lifesum](https://lifesum.com/de/) – Ernährungstracker
-
-- [Komoot](https://www.komoot.de/) – Aktivitäts-/Strecken Tracker
-
 - [Loop Habit Tracker](https://play.google.com/store/apps/details?id=org.isoron.uhabits&hl=de) – Android, selbst eingegebene Habits etc können getrackt werden, CSV Export möglich
 
-- [Sleep Cycle](https://www.sleepcycle.com) - Intelligenter Wecker der den Schlaf analysiert 
+### Activity / Health
+
+- [Apple Health](https://www.apple.com/de/ios/health/) – iPhone-App zum Tracken von gesundheitsrelevanten Daten (Schritte, Herzfrequenz etc.)
+- [Activity Tracker](https://apps.apple.com/de/app/activity-tracker-schrittz%C3%A4hler/id993667592) – Kostenpflichtig (5€), Schritte aufzeichnen
+
+### Fitness & Sport
+
+- [Strava](https://www.strava.com) – Soziales Netzwerk für Lauf- & Radfahraktivitäten
+- [Nike+ Run Club](https://www.nike.com/de/de_de/c/nike-plus/running-app-gps) – Laufaktivitäten aufzeichnen und gegen andere antreten
+- [Garmin Connect](https://apps.apple.com/de/app/garmin-connect/id583446403) – Aktivitäten, die mit Garmin-Geräten aufgezeichnet wurden
+
+### Navigation / GPS
+
+- [Naviki](https://www.naviki.org/de/naviki/app/) – Radfahrten aufzeichnen; Fahrradrouten planen & speichern
+- [Komoot](https://www.komoot.de/) – Aktivitäts-/Strecken Tracker
+
+### Ernährung
+
+- [Lifesum](https://lifesum.com/de/) – Ernährungstracker
+- [Foody](https://apps.apple.com/de/app/foody/id1081899534) – Ernährungs- und Beschwerdentracker zum Aufspüren von Lebensmittelunverträglichkeiten
+
+### Schlaf
+
+- [Sleep Cycle](https://www.sleepcycle.com) - Intelligenter Wecker, der den Schlaf analysiert
+
+### Sonstiges
 
 ---
 
-#### Apps, die nebenbei auch Daten generieren
+### Non-Tracking Apps
 
 - [Little Snitch](https://www.obdev.at/products/littlesnitch/index-de.html) – macht Internetverbindungen von Programmen sichtbar
 
