@@ -13,6 +13,8 @@ Eine Liste mit Apps zum Aufzeichnen und Tracken von Daten
 
 - [Loop Habit Tracker](https://play.google.com/store/apps/details?id=org.isoron.uhabits&hl=de) – Android, selbst eingegebene Habits etc können getrackt werden, CSV Export möglich
 
+- [Sleep Cycle](https://www.sleepcycle.com) - Intelligenter Wecker der den Schlaf analysiert 
+
 ---
 
 - [little snitch](https://www.obdev.at/products/littlesnitch/index-de.html) – macht Internetverbindungen von Programmen sichtbar
