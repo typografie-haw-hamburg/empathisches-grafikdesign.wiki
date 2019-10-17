@@ -5,7 +5,7 @@ Eine Liste mit Apps zum Aufzeichnen und Tracken von Daten
 - [Nomie](https://nomie.app/) – Flexibler web-basierter Tracker, der alles Mögliche aufzeichnen kann
 - [Reporter App](https://apps.apple.com/us/app/reporter-app/id779697486) – App zum Aufzeichnen von Alltagsaktivitäten
 - [Loop Habit Tracker](https://play.google.com/store/apps/details?id=org.isoron.uhabits&hl=de) – Android, selbst eingegebene Habits etc können getrackt werden, CSV Export möglich
-
+- [Life Cycle](http://www.northcube.com/lifecycle/) - App soll angeblich alle Aktivitäten und Daten im Hintergrund aufzeichnen (Location, Schlaf, Arbeit usw.) 30 Tage kostenlos danach kostenpflichtig. 
 ### Activity / Health
 
 - [Apple Health](https://www.apple.com/de/ios/health/) – iPhone-App zum Tracken von gesundheitsrelevanten Daten (Schritte, Herzfrequenz etc.)
