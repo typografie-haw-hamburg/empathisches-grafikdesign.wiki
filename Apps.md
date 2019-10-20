@@ -33,6 +33,8 @@ Eine Liste mit Apps zum Aufzeichnen und Tracken von Daten
 
 ### Sonstiges
 
+- [Google Data Studio](https://datastudio.google.com/) – Googleapp, welche Analysieren und Aufbereiten von Rohdaten aller Art (csv, Habitica, viele Ad-Dienste) ermöglicht, Daten können in verschiedene Darstellungsformen gebracht werden, Export für Weiterverarbeitung allerdings nur eingeschränkt
+
 ---
 
 ### Non-Tracking Apps
