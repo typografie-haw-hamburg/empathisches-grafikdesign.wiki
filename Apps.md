@@ -21,6 +21,7 @@ Eine Liste mit Apps zum Aufzeichnen und Tracken von Daten
 
 - [Naviki](https://www.naviki.org/de/naviki/app/) – Radfahrten aufzeichnen; Fahrradrouten planen & speichern
 - [Komoot](https://www.komoot.de/) – Aktivitäts-/Strecken Tracker
+- [GeoTracker](https://play.google.com/store/apps/details?id=com.ilyabogdanovich.geotracker&hl=de - Routen und Strecken
 
 ### Ernährung
 
